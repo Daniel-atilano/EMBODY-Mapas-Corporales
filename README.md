@@ -53,7 +53,7 @@ Para acceder a los **sujetos** los usuarios deben ingresar a la ruta del servido
 
 > Si estás fuera del cluster/red interna del INB UNAM, es posible que no tengas conectividad directa al servidor (IP privada) ni a las rutas internas.
 
-Se ha creado una ruta de acceso remoto actualizable cada hora donde podras acceder a los resultados de los sujetos buscando el ID: `/misc/charcot/atilanob/mapas_corporales/subject`
+Se ha creado una ruta de acceso remoto actualizable cada hora donde podras acceder a los resultados de los sujetos buscando el ID: `/misc/charcot/atilanob/mapas_corporales/subjects`
 
 ---
 
